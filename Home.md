@@ -1,0 +1,4 @@
+# Sensor fusion useful links
+EKF localization http://docs.ros.org/en/melodic/api/robot_localization/html/preparing_sensor_data.html
+http://docs.ros.org/en/melodic/api/robot_localization/html/configuring_robot_localization.html
+https://github.com/methylDragon/ros-sensor-fusion-tutorial/blob/master/01%20-%20ROS%20and%20Sensor%20Fusion%20Tutorial.md#
