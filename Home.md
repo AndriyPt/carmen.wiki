@@ -5,3 +5,6 @@
 
 # ROS Units convention
 [REP-103](https://www.ros.org/reps/rep-0103.html)
+
+# IMU
+[MPU 9280](https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf#page=38&zoom=100,82,222)
